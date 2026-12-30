@@ -1,0 +1,23 @@
+# Node & Frontend
+node_modules/
+dist/
+.vite/
+
+# Rust / Tauri
+src-tauri/target/
+src-tauri/binaries/
+
+# Python Engine
+engine/.venv/
+engine/__pycache__/
+engine/**/__pycache__/
+engine/*.db
+engine/*.sqlite3
+engine/.pytest_cache/
+engine/build/
+engine/dist/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log

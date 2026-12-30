@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f6f6f5;
+  --bg-surface: #ffffff;
+  --bg-subtle: #efefed;
+  --border-hairline: #e7e7e4;
+  --text-primary: #141414;
+  --text-secondary: #6e6e6a;
+  --pill-dark: #161616;
+  --pill-dark-text: #ffffff;
+}
+
+.dark-studio {
+  --bg-canvas: #121316;
+  --bg-surface: #1a1c21;
+  --bg-subtle: #24272f;
+  --border-hairline: #2a2d36;
+  --text-primary: #eceef2;
+  --text-secondary: #8e94a0;
+  --pill-dark: #eceef2;
+  --pill-dark-text: #121316;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-editorial {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+}
+
+/* Tactile precision ruler ticks inspired by minimal photo editor references */
+.ruler-ticks {
+  background-image: repeating-linear-gradient(
+    to right,
+    currentColor 0,
+    currentColor 1px,
+    transparent 1px,
+    transparent 8px
+  );
+  opacity: 0.22;
+}

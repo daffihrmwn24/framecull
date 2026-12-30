@@ -1,0 +1,548 @@
+{
+  "schema_version": "1.0.0",
+  "default_quota": 25,
+  "min_quota": 10,
+  "quick_quotas": [10, 25, 50, 100],
+  "presets": [
+    {
+      "id": "corporate_seminar",
+      "name": "Korporat, Seminar & Konferensi",
+      "description": "Rapat tahunan, workshop, talkshow, wisuda, dan acara pemerintahan.",
+      "icon": "briefcase",
+      "quality_profile": {
+        "sharpness_weight": 0.45,
+        "exposure_weight": 0.25,
+        "face_eye_weight": 0.30,
+        "motion_blur_tolerance": 0.20,
+        "low_light_tolerance": 0.30,
+        "priority_note": "Ketajaman wajah pembicara, keterbacaan logo/branding, kerapian komposisi."
+      },
+      "moods": [
+        {
+          "id": "establishing_venue",
+          "name": "Establishing Venue",
+          "required": true,
+          "weight": 0.16,
+          "xmp_keyword": "Establishing Venue",
+          "clip_prompts": [
+            "a wide angle photo of a full conference hall with audience and illuminated main stage",
+            "establishing wide shot of a corporate seminar auditorium packed with attendees",
+            "interior architectural view of a business conference venue with stage lighting and big screen"
+          ]
+        },
+        {
+          "id": "formal_authoritative",
+          "name": "Formal & Otoritatif",
+          "required": true,
+          "weight": 0.24,
+          "xmp_keyword": "Formal & Otoritatif",
+          "clip_prompts": [
+            "a keynote speaker presenting at a podium on stage during a formal business conference",
+            "corporate panel discussion with executives holding microphones on stage",
+            "formal award ceremony handshake and trophy presentation on a seminar stage"
+          ]
+        },
+        {
+          "id": "focus_participation",
+          "name": "Fokus & Partisipasi",
+          "required": true,
+          "weight": 0.18,
+          "xmp_keyword": "Fokus & Partisipasi",
+          "clip_prompts": [
+            "attentive conference audience listening intently and taking notes during a workshop",
+            "seminar participant raising hand to ask a question with a microphone in the crowd",
+            "engaged attendees applauding and watching a presentation in a conference room"
+          ]
+        },
+        {
+          "id": "branding_identity",
+          "name": "Branding & Identitas",
+          "required": true,
+          "weight": 0.14,
+          "xmp_keyword": "Branding & Identitas",
+          "clip_prompts": [
+            "close-up detail of corporate event branding banner, sponsor logo backdrop, and signage",
+            "event lanyard badge, branded notebook, and conference merchandise on a table",
+            "registration desk with company logo display and event backdrop"
+          ]
+        },
+        {
+          "id": "networking",
+          "name": "Networking",
+          "required": true,
+          "weight": 0.16,
+          "xmp_keyword": "Networking",
+          "clip_prompts": [
+            "business professionals shaking hands and talking warmly during a conference coffee break",
+            "small group of corporate attendees having a friendly networking discussion in a lobby",
+            "colleagues exchanging business cards and smiling at a seminar networking session"
+          ]
+        },
+        {
+          "id": "group_closing",
+          "name": "Foto Grup Akhir Sesi",
+          "required": false,
+          "weight": 0.07,
+          "xmp_keyword": "Foto Grup",
+          "clip_prompts": [
+            "large group photo of conference speakers and participants posing together on stage",
+            "formal corporate team group portrait smiling at the camera in front of an event backdrop"
+          ]
+        },
+        {
+          "id": "crew_candid",
+          "name": "Candid Panitia Bertugas",
+          "required": false,
+          "weight": 0.05,
+          "xmp_keyword": "Panitia Candid",
+          "clip_prompts": [
+            "event organizer crew wearing lanyard and headset coordinating behind the scenes",
+            "candid photo of seminar committee staff assisting guests at the registration booth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wedding_engagement",
+      "name": "Pernikahan & Pertunangan",
+      "description": "Akad, resepsi, lamaran, dan acara keluarga sakral.",
+      "icon": "heart",
+      "quality_profile": {
+        "sharpness_weight": 0.35,
+        "exposure_weight": 0.25,
+        "face_eye_weight": 0.40,
+        "motion_blur_tolerance": 0.25,
+        "low_light_tolerance": 0.40,
+        "priority_note": "Deteksi ekspresi emosional, mata terbuka pada foto grup, detail estetika."
+      },
+      "moods": [
+        {
+          "id": "sacred_solemn",
+          "name": "Sakral & Khidmat",
+          "required": true,
+          "weight": 0.22,
+          "xmp_keyword": "Sakral & Khidmat",
+          "clip_prompts": [
+            "solemn wedding ceremony vows and ring exchange between bride and groom",
+            "sacred traditional wedding ritual with parents blessing the couple",
+            "bride and groom walking down the aisle during a heartfelt wedding ceremony"
+          ]
+        },
+        {
+          "id": "emotion_intimacy",
+          "name": "Emosi & Intimasi (Candid)",
+          "required": true,
+          "weight": 0.24,
+          "xmp_keyword": "Emosi & Intimasi",
+          "clip_prompts": [
+            "candid emotional wedding moment of bride and groom laughing or crying happy tears",
+            "intimate romantic embrace between wedding couple in soft natural light",
+            "heartfelt hug between bride and parents with genuine emotional expressions"
+          ]
+        },
+        {
+          "id": "aesthetics_detail",
+          "name": "Estetika & Detail",
+          "required": true,
+          "weight": 0.14,
+          "xmp_keyword": "Estetika & Detail",
+          "clip_prompts": [
+            "macro close-up of wedding rings, bridal bouquet flowers, and invitation stationery",
+            "aesthetic detail shot of wedding dress lace, jewelry, and floral table centerpiece",
+            "artistic close-up of wedding cake and delicate venue floral decorations"
+          ]
+        },
+        {
+          "id": "portrait_togetherness",
+          "name": "Potret & Kebersamaan",
+          "required": true,
+          "weight": 0.18,
+          "xmp_keyword": "Potret & Kebersamaan",
+          "clip_prompts": [
+            "formal wedding portrait of bride and groom posing together on the reception stage",
+            "happy family and bridesmaids group photo with the wedding couple smiling at camera",
+            "posed couple portrait of bride and groom in wedding attire"
+          ]
+        },
+        {
+          "id": "ambience_festive",
+          "name": "Ambience & Meriah",
+          "required": true,
+          "weight": 0.12,
+          "xmp_keyword": "Ambience & Meriah",
+          "clip_prompts": [
+            "wide shot of a grand decorated wedding reception hall with warm fairy lights and guests",
+            "festive wedding reception atmosphere with guests cheering, tossing petals, or dancing",
+            "illuminated wedding ballroom decor with dining tables and floral arch"
+          ]
+        },
+        {
+          "id": "getting_ready",
+          "name": "Momen Persiapan (Getting Ready)",
+          "required": false,
+          "weight": 0.06,
+          "xmp_keyword": "Getting Ready",
+          "clip_prompts": [
+            "bride getting hair and makeup done in a bright bridal preparation room",
+            "groom adjusting tie and suit jacket before the wedding ceremony"
+          ]
+        },
+        {
+          "id": "catering_details",
+          "name": "Detail Katering & Hidangan",
+          "required": false,
+          "weight": 0.04,
+          "xmp_keyword": "Detail Hidangan",
+          "clip_prompts": [
+            "elegantly arranged wedding buffet catering dishes and desserts on a banquet table",
+            "close-up of plated fine dining food and drinks at a wedding reception"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "festival_concert",
+      "name": "Festival, Konser & Hiburan",
+      "description": "Konser musik, karnaval, bazar kreatif, dan pertunjukan seni.",
+      "icon": "music",
+      "quality_profile": {
+        "sharpness_weight": 0.35,
+        "exposure_weight": 0.35,
+        "face_eye_weight": 0.30,
+        "motion_blur_tolerance": 0.65,
+        "low_light_tolerance": 0.80,
+        "priority_note": "Toleransi low-light & motion blur artistik, kepadatan crowd, dinamika cahaya."
+      },
+      "moods": [
+        {
+          "id": "stage_high_energy",
+          "name": "Energi Panggung (High Energy)",
+          "required": true,
+          "weight": 0.30,
+          "xmp_keyword": "Energi Panggung",
+          "clip_prompts": [
+            "energetic singer or guitarist performing on stage under dramatic concert spotlights and smoke",
+            "live band performance with vibrant neon stage lighting and dynamic motion",
+            "musician jumping or passionately singing into a microphone on a festival stage"
+          ]
+        },
+        {
+          "id": "crowd_euphoria",
+          "name": "Euforia Massa (Crowd)",
+          "required": true,
+          "weight": 0.25,
+          "xmp_keyword": "Euforia Massa",
+          "clip_prompts": [
+            "cheering concert crowd with hands raised in the air and smartphone flashlights glowing",
+            "euphoric festival audience dancing and singing along under colorful stage beams",
+            "dense energetic crowd jumping in front of a music festival stage at night"
+          ]
+        },
+        {
+          "id": "large_scale_establishing",
+          "name": "Establishing Skala Besar",
+          "required": true,
+          "weight": 0.18,
+          "xmp_keyword": "Establishing Skala Besar",
+          "clip_prompts": [
+            "wide panoramic shot of a massive outdoor music festival stage, giant LED screens, and thousands of people",
+            "aerial or elevated wide view of a packed concert arena illuminated by laser lights and fireworks",
+            "grand establishing shot of a lively night carnival and festival grounds"
+          ]
+        },
+        {
+          "id": "visitor_candid",
+          "name": "Candid Pengunjung",
+          "required": true,
+          "weight": 0.15,
+          "xmp_keyword": "Candid Pengunjung",
+          "clip_prompts": [
+            "candid photo of happy friends laughing and enjoying themselves at an outdoor festival",
+            "festival visitors taking selfies and smiling in colorful outfits",
+            "genuine joyful expression of a concertgoer watching a live show"
+          ]
+        },
+        {
+          "id": "tenant_culinary",
+          "name": "Aktivitas Tenant & Kuliner",
+          "required": false,
+          "weight": 0.07,
+          "xmp_keyword": "Tenant & Kuliner",
+          "clip_prompts": [
+            "bustling street food stalls and creative market booths with visitors browsing at a festival",
+            "artisan vendor serving food and drinks at a vibrant festival bazaar tent"
+          ]
+        },
+        {
+          "id": "backstage_crew",
+          "name": "Momen Backstage & Kru",
+          "required": false,
+          "weight": 0.05,
+          "xmp_keyword": "Backstage & Kru",
+          "clip_prompts": [
+            "sound engineer or lighting operator working at a mixing console during a live concert",
+            "candid backstage moment of performers preparing before walking onto the stage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exhibition_launch",
+      "name": "Pameran, Launching & Aktivasi Brand",
+      "description": "Peluncuran produk, pop-up store, fashion show, dan pameran seni.",
+      "icon": "sparkles",
+      "quality_profile": {
+        "sharpness_weight": 0.50,
+        "exposure_weight": 0.30,
+        "face_eye_weight": 0.20,
+        "motion_blur_tolerance": 0.20,
+        "low_light_tolerance": 0.35,
+        "priority_note": "Fokus tajam pada produk/brand, interaksi tangan/pengunjung dengan objek."
+      },
+      "moods": [
+        {
+          "id": "hero_product",
+          "name": "Hero Produk / Karya",
+          "required": true,
+          "weight": 0.28,
+          "xmp_keyword": "Hero Produk",
+          "clip_prompts": [
+            "sharp hero product shot showcased on an illuminated exhibition pedestal",
+            "close-up commercial photo of a newly launched product or art installation under gallery lighting",
+            "sleek display of featured brand merchandise or fashion piece on a clean showcase"
+          ]
+        },
+        {
+          "id": "visitor_engagement",
+          "name": "Interaksi Pengunjung (Engagement)",
+          "required": true,
+          "weight": 0.26,
+          "xmp_keyword": "Interaksi Pengunjung",
+          "clip_prompts": [
+            "visitor hands-on testing and trying out a product at an interactive brand activation booth",
+            "attendees exploring an art exhibition and interacting with a digital display",
+            "brand ambassador demonstrating a product to an interested customer at a pop-up store"
+          ]
+        },
+        {
+          "id": "brand_space_visual",
+          "name": "Branding & Visual Ruang",
+          "required": true,
+          "weight": 0.20,
+          "xmp_keyword": "Branding & Visual Ruang",
+          "clip_prompts": [
+            "wide architectural shot of a modern brand pop-up store and exhibition booth design",
+            "bold illuminated brand logo installation and curated retail display space",
+            "stylish product launch venue interior with branded lighting and visual merchandising"
+          ]
+        },
+        {
+          "id": "vip_kol_presence",
+          "name": "Kehadiran KOL / VIP",
+          "required": true,
+          "weight": 0.16,
+          "xmp_keyword": "KOL & VIP",
+          "clip_prompts": [
+            "influencer or VIP guest posing stylishly in front of a brand launch media wall",
+            "celebrity or executive holding a featured product and smiling for press cameras",
+            "stylish guests mingling with drinks at an exclusive brand launch party"
+          ]
+        },
+        {
+          "id": "visitor_queue",
+          "name": "Antrean Pengunjung",
+          "required": false,
+          "weight": 0.05,
+          "xmp_keyword": "Antrean Pengunjung",
+          "clip_prompts": [
+            "long line of excited visitors queuing outside a popular pop-up store or exhibition entrance",
+            "crowd waiting to enter a brand activation booth at a busy mall or expo"
+          ]
+        },
+        {
+          "id": "empty_venue_ambience",
+          "name": "Ambience Empty Venue",
+          "required": false,
+          "weight": 0.05,
+          "xmp_keyword": "Empty Venue",
+          "clip_prompts": [
+            "clean empty exhibition hall and spotless brand booth before doors open to the public",
+            "serene wide shot of an empty art gallery or launch space ready for guests"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports_outdoor",
+      "name": "Olahraga & Aktivitas Luar Ruang",
+      "description": "Lomba lari, turnamen, fun bike, dan gathering outdoor.",
+      "icon": "trophy",
+      "quality_profile": {
+        "sharpness_weight": 0.50,
+        "exposure_weight": 0.25,
+        "face_eye_weight": 0.25,
+        "motion_blur_tolerance": 0.45,
+        "low_light_tolerance": 0.25,
+        "priority_note": "Ketajaman subjek bergerak (freeze action), ekspresi intens, momen finis."
+      },
+      "moods": [
+        {
+          "id": "peak_action",
+          "name": "Aksi & Gerakan (Peak Action)",
+          "required": true,
+          "weight": 0.30,
+          "xmp_keyword": "Peak Action",
+          "clip_prompts": [
+            "sharp action sports photo of an athlete running at full speed or jumping mid-air",
+            "dynamic freeze-motion shot of cyclists racing or players competing intensely on a field",
+            "high-speed sports photography capturing peak athletic movement outdoors"
+          ]
+        },
+        {
+          "id": "struggle_celebration",
+          "name": "Ekspresi Perjuangan & Selebrasi",
+          "required": true,
+          "weight": 0.24,
+          "xmp_keyword": "Perjuangan & Selebrasi",
+          "clip_prompts": [
+            "determined athlete sweating with intense focus during a race or match",
+            "victorious runner raising arms in celebration and smiling joyfully after finishing",
+            "teammates hugging and cheering in triumph during a sports tournament"
+          ]
+        },
+        {
+          "id": "start_finish_podium",
+          "name": "Garis Start/Finish & Podium",
+          "required": true,
+          "weight": 0.20,
+          "xmp_keyword": "Start Finish & Podium",
+          "clip_prompts": [
+            "runners crossing the finish line tape under an inflatable race arch",
+            "winners standing on a sports podium holding trophies and wearing medals",
+            "mass start of a marathon race with athletes sprinting past the starting gate"
+          ]
+        },
+        {
+          "id": "track_establishing",
+          "name": "Skala Lintasan (Establishing)",
+          "required": true,
+          "weight": 0.14,
+          "xmp_keyword": "Skala Lintasan",
+          "clip_prompts": [
+            "wide scenic landscape shot of a marathon race route packed with runners on a city street or trail",
+            "establishing wide view of an outdoor sports stadium, field, or cycling course",
+            "panoramic outdoor gathering event with colorful tents, flags, and participants"
+          ]
+        },
+        {
+          "id": "gear_medal_details",
+          "name": "Detail Perlengkapan & Medali",
+          "required": false,
+          "weight": 0.06,
+          "xmp_keyword": "Detail Perlengkapan",
+          "clip_prompts": [
+            "close-up of a finisher medal held in hand, race bib number, or running shoes on asphalt",
+            "detail shot of sports equipment, bicycle wheels, or hydration bottles at a race"
+          ]
+        },
+        {
+          "id": "supporter_cheer",
+          "name": "Dukungan Suporter",
+          "required": false,
+          "weight": 0.06,
+          "xmp_keyword": "Dukungan Suporter",
+          "clip_prompts": [
+            "enthusiastic spectators clapping, holding encouraging signs, and cheering from the sidelines",
+            "supporters giving high-fives to runners along the marathon course"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "private_community",
+      "name": "Acara Privat, Komunitas & Intimate Gathering",
+      "description": "Ulang tahun, reuni, talkshow kecil, buka puasa bersama, dan gathering akrab.",
+      "icon": "users",
+      "quality_profile": {
+        "sharpness_weight": 0.35,
+        "exposure_weight": 0.25,
+        "face_eye_weight": 0.40,
+        "motion_blur_tolerance": 0.35,
+        "low_light_tolerance": 0.60,
+        "priority_note": "Ekspresi natural/tersenyum, pencahayaan hangat, kelengkapan wajah di foto grup."
+      },
+      "moods": [
+        {
+          "id": "warm_candid",
+          "name": "Hangat & Akrab (Candid)",
+          "required": true,
+          "weight": 0.28,
+          "xmp_keyword": "Hangat & Akrab",
+          "clip_prompts": [
+            "candid photo of friends laughing warmly and chatting over dinner in cozy ambient lighting",
+            "genuine joyful smiles and relaxed conversation at an intimate community gathering",
+            "close friends hugging and sharing stories at a reunion or birthday party"
+          ]
+        },
+        {
+          "id": "private_peak_moment",
+          "name": "Momen Puncak Privat",
+          "required": true,
+          "weight": 0.24,
+          "xmp_keyword": "Momen Puncak",
+          "clip_prompts": [
+            "person blowing out glowing birthday cake candles surrounded by cheering friends",
+            "group of people clinking glasses in a celebratory toast at an intimate dinner party",
+            "ceremonial cutting of a celebration cake or traditional tumpeng dish with applause"
+          ]
+        },
+        {
+          "id": "room_vibe",
+          "name": "Suasana Ruang (Vibe)",
+          "required": true,
+          "weight": 0.16,
+          "xmp_keyword": "Suasana Ruang",
+          "clip_prompts": [
+            "cozy warm-lit cafe or private dining venue decorated for an intimate gathering",
+            "wide ambient shot of a lively community meetup with warm string lights and tables",
+            "inviting party room atmosphere with balloons, candles, and guests mingling"
+          ]
+        },
+        {
+          "id": "group_togetherness",
+          "name": "Kebersamaan (Foto Grup)",
+          "required": true,
+          "weight": 0.20,
+          "xmp_keyword": "Kebersamaan Grup",
+          "clip_prompts": [
+            "happy group photo of friends and community members posing closely and smiling at the camera",
+            "fun group selfie or photo booth portrait at a private celebration",
+            "family and friends gathered together for a commemorative group picture"
+          ]
+        },
+        {
+          "id": "food_drink_details",
+          "name": "Detail Makanan & Minuman",
+          "required": false,
+          "weight": 0.06,
+          "xmp_keyword": "Makanan & Minuman",
+          "clip_prompts": [
+            "appetizing close-up of shared dinner dishes, drinks, and desserts on a warm wooden table",
+            "aesthetic photo of birthday cake, coffee cups, or festive snacks at a gathering"
+          ]
+        },
+        {
+          "id": "guest_arrival",
+          "name": "Momen Kedatangan Tamu",
+          "required": false,
+          "weight": 0.06,
+          "xmp_keyword": "Kedatangan Tamu",
+          "clip_prompts": [
+            "host warmly greeting arriving guests at the doorway of a private party",
+            "friends welcoming each other with smiles and hugs as they arrive at a venue"
+          ]
+        }
+      ]
+    }
+  ]
+}

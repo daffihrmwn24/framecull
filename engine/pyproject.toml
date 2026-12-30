@@ -1,0 +1,28 @@
+[project]
+name = "framecull-engine"
+version = "0.1.0"
+description = "100% Offline AI Photo Culling Engine (FastAPI + ONNX Runtime)"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "pydantic>=2.10.0",
+    "pillow>=11.0.0",
+    "pillow-heif>=0.20.0",
+    "rawpy>=0.23.0",
+    "opencv-python-headless>=4.10.0",
+    "imagehash>=4.3.1",
+    "numpy>=1.26.0,<2.3.0",
+    "onnxruntime>=1.20.0",
+    "mediapipe>=0.10.18",
+    "exifread>=3.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "httpx>=0.28.0",
+]
+windows-gpu = [
+    "onnxruntime-directml>=1.20.0",
+]

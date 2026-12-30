@@ -1,0 +1,23 @@
+# Core FastAPI Sidecar
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.10.0
+
+# Image, RAW & Metadata
+pillow>=11.0.0
+pillow-heif>=0.20.0
+rawpy>=0.23.0
+opencv-python-headless>=4.10.0
+imagehash>=4.3.1
+exifread>=3.0.0
+numpy>=1.26.0,<2.3.0
+
+# Offline AI Inference (ONNX Runtime)
+# macOS (Apple Silicon / Intel): onnxruntime includes CoreML Execution Provider
+# Windows GPU: replace onnxruntime with onnxruntime-directml or onnxruntime-gpu
+onnxruntime>=1.20.0
+mediapipe>=0.10.18
+
+# Testing
+pytest>=8.3.0
+httpx>=0.28.0
